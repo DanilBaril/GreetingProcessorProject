@@ -11,12 +11,13 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
-}
-
-kotlin {
-    jvmToolchain(23)
+    implementation(kotlin("stdlib"))
 }
 
 tasks.test {
     useJUnitPlatform()
+}
+
+kotlin {
+    jvmToolchain(23)
 }
